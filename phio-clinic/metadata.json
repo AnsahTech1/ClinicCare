@@ -1,0 +1,6 @@
+{
+  "name": "Clinic Care OPD — Santé Plus Polyclinic",
+  "description": "Outpatient Department (OPD) appointment booking, reception check-in, acuity triage, general consultation, specialist referral, and inpatient admission handoff for Santé Plus Polyclinic, Bamenda.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

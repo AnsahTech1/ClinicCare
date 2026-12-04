@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clinic Care OPD — Santé Plus Polyclinic, Bamenda</title>
+    <meta name="description" content="Outpatient Department (OPD) appointment booking, reception check-in, acuity triage, general consultation, specialist referral, and admission handoff for Santé Plus Polyclinic, Bamenda." />
+    <meta property="og:title" content="Clinic Care OPD — Santé Plus Polyclinic, Bamenda" />
+    <meta property="og:description" content="Outpatient Department (OPD) booking, triage, consultation, and referral workflow for Santé Plus Polyclinic." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('cliniccare_theme');
+          var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (dark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F0F5FF] text-[#0B1B36] dark:bg-[#080F1E] dark:text-white antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
